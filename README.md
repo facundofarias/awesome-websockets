@@ -421,6 +421,7 @@ A curated list of WebSockets related principles and technologies.
 - [Writing WebSocket client applications (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications) - MDN reference for building browser WebSocket clients.
 - [WebSocket (javascript.info)](https://javascript.info/websocket) - Clear, modern chapter on the browser WebSocket API with runnable examples.
 - [Using WebSockets on Cloudflare Workers](https://developers.cloudflare.com/workers/examples/websockets/) - Official docs and example for handling WebSockets at the edge.
+- [How to Use WebSockets With Flask and JavaScript](https://www.hassandev.me/blog/youtube/the-only-websockets-tutorial-you-need-NFe9MfyZgCY) - Written tutorial with an embedded video on how the connection works and when to pick it over HTTP.
 
 
 ### Books
