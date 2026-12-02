@@ -336,6 +336,7 @@ A curated list of WebSockets related principles and technologies.
 - [PubNub](https://www.pubnub.com) - Realtime edge messaging platform delivering pub/sub over WebSockets at global scale.
 - [Pusher Channels](https://pusher.com) - Hosted WebSocket API for pub/sub realtime features with client SDKs across platforms.
 - [Supabase Realtime](https://supabase.com/docs/guides/realtime) - Realtime engine broadcasting Postgres changes, presence, and messages to clients over WebSockets.
+- [Ulabase](https://ulabase.com/docs/change-streams) - Managed MongoDB backend that sends document changes to clients over WebSockets, filtered on the server for each user.
 
 ## GUI Testing Tools
 
