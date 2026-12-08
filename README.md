@@ -206,6 +206,7 @@ A curated list of WebSockets related principles and technologies.
 - [Bun WebSockets](https://bun.sh/docs/api/websockets) - Native high-performance WebSocket server built into the Bun runtime with pub/sub support.
 - [deepstream.io](https://deepstream.io/) - Open realtime server a fast, secure and scalable realtime server for mobile, web & iot.
 - [faye-websocket-node](https://github.com/faye/faye-websocket-node) - Standards-compliant WebSocket client and server.
+- [fulmine.js](https://github.com/nigrosimone/fulmine.js) - Express 5 API on uWebSockets.js, with WebSocket routes next to the HTTP ones (`app.ws()`) and socket.io support.
 - [graphql-ws](https://github.com/enisdenjo/graphql-ws) - Coherent, zero-dependency, spec-compliant GraphQL over WebSocket server and client.
 - [Hono WebSocket Helper](https://hono.dev/docs/helpers/websocket) - Built-in WebSocket helper for the Hono framework across Cloudflare Workers, Bun, Deno, and Node.js.
 - [netflux](https://coast-team.github.io/netflux/) - JavaScript client and server side transport API based on WebRTC & WebSocket
