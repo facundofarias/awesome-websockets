@@ -316,6 +316,7 @@ A curated list of WebSockets related principles and technologies.
 - [RFC7692](https://www.rfc-editor.org/rfc/rfc7692) - Compression Extensions for WebSocket (permessage-deflate).
 - [RFC8441](https://www.rfc-editor.org/rfc/rfc8441) - Bootstrapping WebSockets with HTTP/2.
 - [The WebSocket API](https://websockets.spec.whatwg.org) - WebSockets - Living Standard.
+- [1322 Monitors](https://1322.io/platforms/x) - Real-time WebSocket feeds for tracked public accounts across X (Twitter), Truth Social, Instagram, YouTube, TikTok, Binance Square, FOMO and 21 news outlets (paid plans), with a keyless 60s-delayed public SSE/JSON [sandbox](https://1322.io/sandbox).
 - [Live Tennis API](https://docs.livetennisapi.com) - Real-time tennis score events (point-by-point state, serving, break points) streamed over WebSocket on paid tiers, with a free REST tier. SDKs for [Node.js](https://www.npmjs.com/package/livetennisapi) and [Python](https://pypi.org/project/livetennisapi/).
 - [OCPP 1.6-J by Example](https://www.buildbyravirai.com/blog/ocpp-1-6-j-messages-by-example-csms) - The EV charging protocol that runs as a WebSocket subprotocol, shown through the eight messages a charging backend handles, with real payloads.
 - [TikTokLive](https://github.com/isaackogan/TikTokLive/) - A TikTok LIVE API Client built in Python, with strict mypy type safety & a copyleft license. Real-time TikTok LIVE stream events (gifts, chats, etc.) over WebSocket.
