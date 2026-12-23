@@ -380,7 +380,7 @@ A curated list of WebSockets related principles and technologies.
 - [The top 10 realtime web apps](http://www.creativebloq.com/app-design/top-10-realtime-web-apps-5133752)
 - [Super sync sports](https://blog.chromium.org/2013/02/on-track-with-chrome-super-sync-sports.html)
 - [Kaazing](https://kaazing.com/)
-- [Taskade](https://taskade.com) - Real-time collaborative task lists and outlines.
+- [Taskade](https://taskade.com) - Real-time collaborative workspace for projects, AI agents and automations.
 
 ## Security
 
