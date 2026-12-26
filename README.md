@@ -256,7 +256,7 @@ A curated list of WebSockets related principles and technologies.
 - [Simple Http Server](https://github.com/keijack/python-simple-http-server) A simple HTTP server, including support of numerous websocket events like `on_text_message`, `on_binary_message` etc. And even `on_binary_frame`.
 - [simple-websocket](https://github.com/miguelgrinberg/simple-websocket) - Simple WebSocket server and client for Python built on WSGI/ASGI.
 - [Socketify.py](https://github.com/cirospaciari/socketify.py) - Fast WebSocket and HTTP server for Python built on uWebSockets, with ASGI/WSGI support.
-- [Starlette](https://www.starlette.io/websockets/)
+- [Starlette](https://starlette.dev/websockets/)
 - [Tornado](http://www.tornadoweb.org/) - Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed.
 - [WebRockets](https://github.com/ploMP4/webrockets) - Rust-powered WebSocket server with Django integration, message pattern matching, Pydantic validation, and more.
 - [WebSocket Benchmarker](https://github.com/healeycodes/websocket-benchmarker) - CLI tool for benchmarking WebSocket Servers.
