@@ -32,6 +32,7 @@ To keep this list curated rather than exhaustive, entries that point to a projec
 - The project should be **well documented** — a clear README, usage examples, and setup instructions so others can actually adopt it.
 - Prefer **one canonical entry per language/ecosystem** over many near-duplicate ports of the same tool.
 - **Avoid self-promotion.** Submissions should benefit the community, not primarily advertise your own project; if you are the author, please disclose it in the pull request.
+- **No commercial data feeds.** This list focuses on tools for building with WebSockets, so we no longer add paid data APIs (market prices, social media, sports scores, etc.) that are merely delivered over them.
 
 Star count is a guideline, not a hard gate — a low-star project may still be accepted if it is the shared protocol or dependency that already-listed projects build on. Reference material (RFCs, specs, articles, talks) is exempt from the star criterion.
 
